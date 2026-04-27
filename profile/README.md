@@ -26,9 +26,9 @@ Field sales management platform for distributors. Route planning, visit tracking
 - Integrated OKK (call quality control) module
 - In production with the first external client signed Q1 2026
 
-→ [selloutmcp.ru](https://selloutmcp.ru) · [market.selloutmcp.ru](https://market.selloutmcp.ru)
+→ [sellout-mcp.com](https://sellout-mcp.com/) · [alpes-it.ru](https://alpes-it.ru)
 
-### 🎙 Azara OKK
+### 🎙 OKK
 Standalone AI call quality control. Speaker role identification, automated scoring, coaching insights — no manual listening required. Spun out of Sellout MCP's internal QC engine and being packaged as a separate SaaS.
 
 ## Stack
@@ -50,7 +50,7 @@ Standalone AI call quality control. Speaker role identification, automated scori
 
 For pilots, partnerships, or to chat:
 
-- Web — [selloutmcp.ru](https://selloutmcp.ru)
+- Web — [sellout-mcp.com](https://sellout-mcp.com/) · [alpes-it.ru](https://alpes-it.ru)
 - Email — *add contact email*
 - Telegram — *add handle*
 
